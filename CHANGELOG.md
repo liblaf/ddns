@@ -7,7 +7,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog-config-spec/blob/master/versions/2.2.0/README.md),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [v2.0.14](https://github.com/liblaf/ddns/releases/tag/v2.0.14) - 2026-11-17
+## [v2.0.15](https://github.com/liblaf/ddns/releases/tag/v2.0.15) - 2026-12-06
+
+### 🐛 Bug Fixes
+
+- **(deps)** update module github.com/cloudflare/cloudflare-go/v7 to v7.16.0 (#140) - [5234a96](https://github.com/liblaf/ddns/commit/5234a967538a72784ab273955c03745f2e8cd98c) by [@renovate[bot]](https://github.com/apps/renovate)
+
+### ❤️ Contributors
+
+- [@liblaf-copier[bot]](https://github.com/apps/liblaf-copier)
+- [@renovate[bot]](https://github.com/apps/renovate)
+
+## [v2.0.14](https://github.com/liblaf/ddns/releases/tag/v2.0.14) - 2026-11-22
 
 ### ⚙️ Continuous Integrations
 
@@ -15,6 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### ❤️ Contributors
 
+- [@liblaf-release-please[bot]](https://github.com/apps/liblaf-release-please)
 - [@renovate[bot]](https://github.com/apps/renovate)
 
 ## [v2.0.13](https://github.com/liblaf/ddns/releases/tag/v2.0.13) - 2026-11-15
